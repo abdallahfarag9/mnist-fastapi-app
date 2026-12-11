@@ -1,0 +1,9 @@
+streamlit
+fastapi
+uvicorn
+pydantic
+requests
+tensorflow
+numpy
+pillow
+huggingface_hub
